@@ -58,6 +58,8 @@ LLMやクラウドを使う実験には、APIキーなどの設定が別途必�
 
 ## 開発用ドキュメント
 
+- [開発メモ（研究・実装アイデア）](dev_memo.md): AIDBの研究知見、検証案、追記ルール
+
 - [AGENTS.md](AGENTS.md): 作業方針と研究・実行の検証ルール
 - [PLANS.md](PLANS.md): ExecPlanの作成・更新方法
 - [.agent/](.agent/): 各作業の計画、進捗、判断の記録
